@@ -1,0 +1,5 @@
+aws_region = "eu-north-1"
+vpc_cidr_block = "172.30.0.0/16"
+public_subnet_cidr_block = "172.30.1.0/24"
+private_subnet_cidr_block = "172.30.2.0/24"
+internet_cidr_block = "0.0.0.0/0"
